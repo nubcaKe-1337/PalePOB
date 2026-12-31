@@ -1,0 +1,18 @@
+# Rust build outputs
+pale-pob-rs/target/
+
+# Compiled binaries & release archives (distributed via GitHub Releases)
+dist/
+build/
+*.exe
+*.pdb
+*.zip
+
+# Python caches
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Separate local tooling / third-party checkouts
+pob-mcp/
+tools/pob-luajit/

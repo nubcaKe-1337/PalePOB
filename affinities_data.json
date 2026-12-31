@@ -1,0 +1,1263 @@
+{
+  "greater aegis affinity": {
+    "tier": "greater",
+    "name": "Aegis Affinity",
+    "tag": "energy_shield",
+    "bonuses": [
+      "15% of Elemental Damage taken Recouped as Energy Shield",
+      "+100 to maximum Energy Shield",
+      "20% increased Energy Shield Recharge Rate",
+      "16% faster start of Energy Shield Recharge",
+      "-0.3 seconds to Energy Shield Recharge delay if all Equipped Armour Items grant Energy Shield",
+      "70% increased Energy Shield from Equipped Body Armour",
+      "3% increased Energy Shield Recharge Rate per 5% missing Energy Shield"
+    ],
+    "trade_id": "explicit.stat_2541588780|11"
+  },
+  "greater agility affinity": {
+    "tier": "greater",
+    "name": "Agility Affinity",
+    "tag": "speed",
+    "bonuses": [
+      "15% reduced Slowing Potency of Debuffs on You",
+      "Debuffs on you expire 20% faster",
+      "4% increased Movement Speed",
+      "Buffs on you expire 10% slower",
+      "Ignore all Movement Penalties from Armour",
+      "6% increased Skill Speed",
+      "When you stop Sprinting, gain Onslaught for 4 seconds if you were Sprinting for at least 4 seconds"
+    ],
+    "trade_id": "explicit.stat_2541588780|13"
+  },
+  "greater anima affinity": {
+    "tier": "greater",
+    "name": "Anima Affinity",
+    "tag": "mana",
+    "bonuses": [
+      "+60 to maximum Mana",
+      "20% of Damage taken Recouped as Mana",
+      "12% of Damage is taken from Mana before Life",
+      "3% increased Mana Regeneration Rate per 10% missing Mana",
+      "6% increased maximum Mana",
+      "20% increased Mana Recovery rate",
+      "Gain Arcane Surge for 8 seconds after spending a total of 100% of your maximum Mana"
+    ],
+    "trade_id": "explicit.stat_2541588780|8"
+  },
+  "greater arcana affinity": {
+    "tier": "greater",
+    "name": "Arcana Affinity",
+    "tag": "caster",
+    "bonuses": [
+      "16% increased Spell Damage",
+      "16% increased Cost Efficiency of Spells",
+      "8% increased Cast Speed",
+      "16% increased Skill Effect Duration",
+      "4% increased Cast Speed for each different Spell you've Cast in the last eight seconds",
+      "Every 7 seconds the next Spell you cast yourself ignores upfront Costs",
+      "+1 to Level of all Spell Skills"
+    ],
+    "trade_id": "explicit.stat_2541588780|16"
+  },
+  "greater assault affinity": {
+    "tier": "greater",
+    "name": "Assault Affinity",
+    "tag": "attack",
+    "bonuses": [
+      "16% increased Attack Damage",
+      "16% increased Cost Efficiency of Attacks",
+      "20% increased Accuracy Rating",
+      "12% increased Area of Effect for Attacks",
+      "1% increased Attack Speed per Attack used Recently, up to 12%",
+      "Cannot be Light Stunned while Attacking",
+      "+1 to Level of all Attack Skills"
+    ],
+    "trade_id": "explicit.stat_2541588780|15"
+  },
+  "greater bewitchment affinity": {
+    "tier": "greater",
+    "name": "Bewitchment Affinity",
+    "tag": "curse",
+    "bonuses": [
+      "15% increased Mana Cost Efficiency of Curses",
+      "35% reduced effect of Curses on you",
+      "12% increased Curse Magnitudes",
+      "Corpses of enemies you Curse are Destroyed on kill",
+      "18% increased Area of Effect of Curses",
+      "Curses have no Activation Delay while you are on Low Mana",
+      "+1 to Level of all Curse Skills"
+    ],
+    "trade_id": "explicit.stat_2541588780|19"
+  },
+  "greater defiance affinity": {
+    "tier": "greater",
+    "name": "Defiance Affinity",
+    "tag": "resistance",
+    "bonuses": [
+      "+12% to all Elemental Resistances",
+      "20% increased Elemental Ailment Threshold",
+      "+1% to all maximum Resistances",
+      "30% reduced duration of Ailments on you",
+      "Your Elemental Resistances cannot be lowered by Curses",
+      "33% increased Elemental Resistances",
+      "5% of Physical Damage from Hits taken as Damage of a Random Element"
+    ],
+    "trade_id": "explicit.stat_2541588780|17"
+  },
+  "greater elusion affinity": {
+    "tier": "greater",
+    "name": "Elusion Affinity",
+    "tag": "evasion",
+    "bonuses": [
+      "30% increased Blind Effect",
+      "+200 to Evasion Rating",
+      "10% increased Deflection Rating",
+      "Prevent +2% of Damage from Deflected Hits",
+      "5% increased Movement Speed if all Equipped Armour Items grant Evasion Rating",
+      "50% increased Evasion Rating from Equipped Body Armour",
+      "+400 to Evasion Rating if you've Deflected a Hit Recently"
+    ],
+    "trade_id": "explicit.stat_2541588780|10"
+  },
+  "greater entropy affinity": {
+    "tier": "greater",
+    "name": "Entropy Affinity",
+    "tag": "chaos",
+    "bonuses": [
+      "11% increased Withered Magnitude",
+      "+17% to Chaos Resistance",
+      "+1% to Maximum Chaos Resistance",
+      "Gain 11% of Damage as Extra Chaos Damage",
+      "37% increased Decay inflicted",
+      "Chaos Resistance of Enemies in your Presence is 0",
+      "+1 to Level of all Chaos Skills"
+    ],
+    "trade_id": "explicit.stat_2541588780|4"
+  },
+  "greater fulmination affinity": {
+    "tier": "greater",
+    "name": "Fulmination Affinity",
+    "tag": "lightning",
+    "bonuses": [
+      "+20% to Lightning Resistance",
+      "33% reduced effect of Shock on you",
+      "+1% to Maximum Lightning Resistance",
+      "Gain 10% of Damage as Extra Lightning Damage",
+      "Hits Ignore enemy Lightning Resistance",
+      "Lightning Damage is Lucky against Electrocuted targets",
+      "+1 to Level of all Lightning Skills"
+    ],
+    "trade_id": "explicit.stat_2541588780|3"
+  },
+  "greater glacial affinity": {
+    "tier": "greater",
+    "name": "Glacial Affinity",
+    "tag": "cold",
+    "bonuses": [
+      "+20% to Cold Resistance",
+      "33% reduced Freeze Duration on you",
+      "+1% to Maximum Cold Resistance",
+      "Gain 10% of Damage as Extra Cold Damage",
+      "Hits Ignore enemy Cold Resistance",
+      "Enemies Frozen by you take 12% increased Damage",
+      "+1 to Level of all Cold Skills"
+    ],
+    "trade_id": "explicit.stat_2541588780|2"
+  },
+  "greater impact affinity": {
+    "tier": "greater",
+    "name": "Impact Affinity",
+    "tag": "physical",
+    "bonuses": [
+      "50% reduced Duration of Bleeding on You",
+      "40% increased Stun Buildup",
+      "20% increased Global Physical Damage",
+      "Gain 10% of Damage as Extra Physical Damage",
+      "Hits have 20% chance to ignore Enemy Monster Physical Damage Reduction",
+      "30% increased Stun Threshold",
+      "+1 to Level of all Physical Skills"
+    ],
+    "trade_id": "explicit.stat_2541588780|5"
+  },
+  "greater influence affinity": {
+    "tier": "greater",
+    "name": "Influence Affinity",
+    "tag": "aura",
+    "bonuses": [
+      "Allies in your Presence have 50% reduced duration of Ailments on them",
+      "20% increased Presence Area of Effect",
+      "Allies in your Presence have 50% increased Stun and Ailment Threshold",
+      "8% increased Reservation Efficiency of Aura Skills",
+      "Allies in your Presence have +2% to maximum Elemental Resistances",
+      "Aura Skills have 16% increased Magnitudes",
+      "+1 to Level of all Aura Skills"
+    ],
+    "trade_id": "explicit.stat_2541588780|14"
+  },
+  "greater leadership affinity": {
+    "tier": "greater",
+    "name": "Leadership Affinity",
+    "tag": "minion",
+    "bonuses": [
+      "Minions have +20% to all Elemental Resistances",
+      "Minions have 16% increased maximum Life",
+      "Minions deal 18% increased Damage",
+      "Minions Revive 12% faster",
+      "Minions don't die until 4 seconds after their Life is reduced to 0",
+      "6% increased Reservation Efficiency of Minion Skills",
+      "Your Minions are Gigantic"
+    ],
+    "trade_id": "explicit.stat_2541588780|6"
+  },
+  "greater menace affinity": {
+    "tier": "greater",
+    "name": "Menace Affinity",
+    "tag": "critical",
+    "bonuses": [
+      "Hits against you have 25% reduced Critical Damage Bonus",
+      "12% increased Critical Hit Chance",
+      "20% increased Accuracy Rating",
+      "12% increased Critical Damage Bonus",
+      "1% increased Critical Damage Bonus per 333 Accuracy Rating",
+      "+2% to Critical Hit Chance",
+      "Critical Strikes have Culling Strike"
+    ],
+    "trade_id": "explicit.stat_2541588780|12"
+  },
+  "greater molten affinity": {
+    "tier": "greater",
+    "name": "Molten Affinity",
+    "tag": "fire",
+    "bonuses": [
+      "+20% to Fire Resistance",
+      "33% reduced Magnitude of Ignite on you",
+      "+1% to Maximum Fire Resistance",
+      "Gain 10% of Damage as Extra Fire Damage",
+      "Hits Ignore enemy Fire Resistance",
+      "Fire Skills Cover Enemies in Ash for 4 seconds on Hit",
+      "+1 to Level of all Fire Skills"
+    ],
+    "trade_id": "explicit.stat_2541588780|1"
+  },
+  "greater resilience affinity": {
+    "tier": "greater",
+    "name": "Resilience Affinity",
+    "tag": "armour",
+    "bonuses": [
+      "+20% of Armour also applies to Chaos Damage",
+      "+200 to Armour",
+      "Ignore all Movement Penalties from Armour",
+      "+300 to Stun Threshold",
+      "20% of Armour also applies to Elemental Damage for each of your Elemental Resistances which is below 50%",
+      "50% increased Armour from Equipped Body Armour",
+      "Gain 6% of the total Armour on your Equipped Items as Guard for 8 seconds every 8 seconds"
+    ],
+    "trade_id": "explicit.stat_2541588780|9"
+  },
+  "greater vitae affinity": {
+    "tier": "greater",
+    "name": "Vitae Affinity",
+    "tag": "life",
+    "bonuses": [
+      "+60 to maximum Life",
+      "12% of Damage taken Recouped as Life",
+      "Regenerate 1% of maximum Life per second",
+      "3% increased Life Recovery rate per 5% missing Unreserved Life",
+      "6% increased maximum Life",
+      "2% chance to Recover all Life when you Kill an Enemy",
+      "Recover 100% of your maximum Life on reaching Low Life, no more than once every 30 seconds"
+    ],
+    "trade_id": "explicit.stat_2541588780|7"
+  },
+  "greater wasting affinity": {
+    "tier": "greater",
+    "name": "Wasting Affinity",
+    "tag": "ailment",
+    "bonuses": [
+      "18% reduced duration of Ailments on you",
+      "Damaging Ailments deal damage 10% faster",
+      "12% increased Duration of Damaging Ailments on Enemies",
+      "20% increased chance to inflict Ailments against Rare or Unique Enemies",
+      "33% increased Magnitude of Damaging Ailments you inflict with Opening Blows",
+      "Remove all Damaging Ailments when you reach Low Life",
+      "33% increased Magnitude of Damaging Ailments you inflict on targets which are on Low Life"
+    ],
+    "trade_id": "explicit.stat_2541588780|18"
+  },
+  "lesser aegis affinity": {
+    "tier": "lesser",
+    "name": "Aegis Affinity",
+    "tag": "energy_shield",
+    "bonuses": [
+      "12% increased maximum Energy Shield",
+      "+50 to maximum Energy Shield",
+      "8% faster start of Energy Shield Recharge"
+    ],
+    "trade_id": "explicit.stat_1867001943|11"
+  },
+  "lesser agility affinity": {
+    "tier": "lesser",
+    "name": "Agility Affinity",
+    "tag": "speed",
+    "bonuses": [
+      "4% increased Skill Speed",
+      "2% increased Movement Speed",
+      "8% increased Cooldown Recovery Rate"
+    ],
+    "trade_id": "explicit.stat_1867001943|13"
+  },
+  "lesser anima affinity": {
+    "tier": "lesser",
+    "name": "Anima Affinity",
+    "tag": "mana",
+    "bonuses": [
+      "+30 to maximum Mana",
+      "8% of Damage taken Recouped as Mana",
+      "20% increased Mana Regeneration Rate"
+    ],
+    "trade_id": "explicit.stat_1867001943|8"
+  },
+  "lesser arcana affinity": {
+    "tier": "lesser",
+    "name": "Arcana Affinity",
+    "tag": "caster",
+    "bonuses": [
+      "2% increased Cast Speed",
+      "8% increased Spell Damage",
+      "8% increased Cost Efficiency of Spells"
+    ],
+    "trade_id": "explicit.stat_1867001943|16"
+  },
+  "lesser assault affinity": {
+    "tier": "lesser",
+    "name": "Assault Affinity",
+    "tag": "attack",
+    "bonuses": [
+      "8% increased Attack Damage",
+      "2% increased Attack Speed",
+      "8% increased Cost Efficiency of Attacks"
+    ],
+    "trade_id": "explicit.stat_1867001943|15"
+  },
+  "lesser bewitchment affinity": {
+    "tier": "lesser",
+    "name": "Bewitchment Affinity",
+    "tag": "curse",
+    "bonuses": [
+      "25% reduced effect of Curses on you",
+      "8% faster Curse Activation",
+      "10% increased Area of Effect of Curses"
+    ],
+    "trade_id": "explicit.stat_1867001943|19"
+  },
+  "lesser defiance affinity": {
+    "tier": "lesser",
+    "name": "Defiance Affinity",
+    "tag": "resistance",
+    "bonuses": [
+      "+8% to all Elemental Resistances",
+      "14% increased Elemental Ailment Threshold",
+      "+11% to Chaos Resistance"
+    ],
+    "trade_id": "explicit.stat_1867001943|17"
+  },
+  "lesser elusion affinity": {
+    "tier": "lesser",
+    "name": "Elusion Affinity",
+    "tag": "evasion",
+    "bonuses": [
+      "12% increased Evasion Rating",
+      "+100 to Evasion Rating",
+      "Gain Deflection Rating equal to 12% of Evasion Rating"
+    ],
+    "trade_id": "explicit.stat_1867001943|10"
+  },
+  "lesser entropy affinity": {
+    "tier": "lesser",
+    "name": "Entropy Affinity",
+    "tag": "chaos",
+    "bonuses": [
+      "+11% to Chaos Resistance",
+      "+1% to Maximum Chaos Resistance",
+      "5% of Physical Damage from Hits taken as Chaos Damage"
+    ],
+    "trade_id": "explicit.stat_1867001943|4"
+  },
+  "lesser fulmination affinity": {
+    "tier": "lesser",
+    "name": "Fulmination Affinity",
+    "tag": "lightning",
+    "bonuses": [
+      "10% increased Lightning Damage",
+      "+12% to Lightning Resistance",
+      "+1% to Maximum Lightning Resistance"
+    ],
+    "trade_id": "explicit.stat_1867001943|3"
+  },
+  "lesser glacial affinity": {
+    "tier": "lesser",
+    "name": "Glacial Affinity",
+    "tag": "cold",
+    "bonuses": [
+      "10% increased Cold Damage",
+      "+12% to Cold Resistance",
+      "+1% to Maximum Cold Resistance"
+    ],
+    "trade_id": "explicit.stat_1867001943|2"
+  },
+  "lesser impact affinity": {
+    "tier": "lesser",
+    "name": "Impact Affinity",
+    "tag": "physical",
+    "bonuses": [
+      "12% increased Global Physical Damage",
+      "20% increased Stun Buildup",
+      "Opening Blows Crush targets"
+    ],
+    "trade_id": "explicit.stat_1867001943|5"
+  },
+  "lesser influence affinity": {
+    "tier": "lesser",
+    "name": "Influence Affinity",
+    "tag": "aura",
+    "bonuses": [
+      "12% increased Presence Area of Effect",
+      "4% increased Reservation Efficiency of Aura Skills",
+      "Aura Skills have 8% increased Magnitudes"
+    ],
+    "trade_id": "explicit.stat_1867001943|14"
+  },
+  "lesser leadership affinity": {
+    "tier": "lesser",
+    "name": "Leadership Affinity",
+    "tag": "minion",
+    "bonuses": [
+      "Minions have +12% to all Elemental Resistances",
+      "Minions deal 12% increased Damage",
+      "Minions Revive 8% faster"
+    ],
+    "trade_id": "explicit.stat_1867001943|6"
+  },
+  "lesser menace affinity": {
+    "tier": "lesser",
+    "name": "Menace Affinity",
+    "tag": "critical",
+    "bonuses": [
+      "10% increased Critical Damage Bonus",
+      "Hits against you have 15% reduced Critical Damage Bonus",
+      "8% increased Critical Hit Chance"
+    ],
+    "trade_id": "explicit.stat_1867001943|12"
+  },
+  "lesser molten affinity": {
+    "tier": "lesser",
+    "name": "Molten Affinity",
+    "tag": "fire",
+    "bonuses": [
+      "10% increased Fire Damage",
+      "+12% to Fire Resistance",
+      "+1% to Maximum Fire Resistance"
+    ],
+    "trade_id": "explicit.stat_1867001943|1"
+  },
+  "lesser resilience affinity": {
+    "tier": "lesser",
+    "name": "Resilience Affinity",
+    "tag": "armour",
+    "bonuses": [
+      "12% increased Armour",
+      "+100 to Armour",
+      "2% of Physical Damage prevented Recouped as Life"
+    ],
+    "trade_id": "explicit.stat_1867001943|9"
+  },
+  "lesser vitae affinity": {
+    "tier": "lesser",
+    "name": "Vitae Affinity",
+    "tag": "life",
+    "bonuses": [
+      "+30 to maximum Life",
+      "8% of Damage taken Recouped as Life",
+      "Regenerate 0.2% of maximum Life per second"
+    ],
+    "trade_id": "explicit.stat_1867001943|7"
+  },
+  "lesser wasting affinity": {
+    "tier": "lesser",
+    "name": "Wasting Affinity",
+    "tag": "ailment",
+    "bonuses": [
+      "12% increased Duration of Damaging Ailments on Enemies",
+      "8% increased chance to inflict Ailments",
+      "Damaging Ailments deal damage 6% faster"
+    ],
+    "trade_id": "explicit.stat_1867001943|18"
+  },
+  "moderate adjuration affinity": {
+    "tier": "moderate",
+    "name": "Adjuration Affinity",
+    "tag": "minion",
+    "bonuses": [
+      "Minions deal 20% increased Damage with Command Skills",
+      "20% increased Duration of each Puppet Master stack",
+      "35% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill",
+      "Minions deal 12% increased Damage with Command Skills",
+      "+1 maximum stacks of Puppet Master"
+    ],
+    "trade_id": "explicit.stat_3850797892|20"
+  },
+  "moderate aegis affinity": {
+    "tier": "moderate",
+    "name": "Aegis Affinity",
+    "tag": "energy_shield",
+    "bonuses": [
+      "12% faster start of Energy Shield Recharge",
+      "16% increased maximum Energy Shield",
+      "Add 20% of maximum Energy Shield to your Ailment Threshold",
+      "Add 20% of maximum Energy Shield to your Stun Threshold",
+      "10% of Physical Damage taken Recouped as Energy Shield"
+    ],
+    "trade_id": "explicit.stat_3850797892|30"
+  },
+  "moderate agility affinity": {
+    "tier": "moderate",
+    "name": "Agility Affinity",
+    "tag": "speed",
+    "bonuses": [
+      "3% increased Movement Speed",
+      "Buffs on you expire 5% slower",
+      "Remove a random Ailment when you start Sprinting",
+      "8% increased Movement Speed while Sprinting",
+      "Cannot be Heavy Stunned while Sprinting if you've been Hit Recently"
+    ],
+    "trade_id": "explicit.stat_3850797892|35"
+  },
+  "moderate alacrity affinity": {
+    "tier": "moderate",
+    "name": "Alacrity Affinity",
+    "tag": "speed",
+    "bonuses": [
+      "3% increased Movement Speed",
+      "10% reduced Slowing Potency of Debuffs on You",
+      "10% increased Cooldown Recovery Rate",
+      "5% increased Cooldown Recovery Rate per different Skill with a Cooldown you've used Recently",
+      "10% increased Damage with Hits per different Skill on Cooldown"
+    ],
+    "trade_id": "explicit.stat_3850797892|37"
+  },
+  "moderate anemia affinity": {
+    "tier": "moderate",
+    "name": "Anemia Affinity",
+    "tag": "ailment",
+    "bonuses": [
+      "Bleeding you inflict deals damage 8% faster",
+      "12% increased Bleeding Duration",
+      "8% increased Magnitude of Bleeding you inflict",
+      "12% reduced duration of Ailments on you",
+      "20% chance to Aggravate Bleeding on targets you Hit with Attacks"
+    ],
+    "trade_id": "explicit.stat_3850797892|56"
+  },
+  "moderate anima affinity": {
+    "tier": "moderate",
+    "name": "Anima Affinity",
+    "tag": "mana",
+    "bonuses": [
+      "12% increased Mana Cost Efficiency",
+      "4% increased maximum Mana",
+      "8% of Damage is taken from Mana before Life",
+      "8% increased Mana Recovery rate",
+      "You count as on Full Mana while you are on Low Mana"
+    ],
+    "trade_id": "explicit.stat_3850797892|25"
+  },
+  "moderate arctic affinity": {
+    "tier": "moderate",
+    "name": "Arctic Affinity",
+    "tag": "cold",
+    "bonuses": [
+      "+1% to Maximum Cold Resistance",
+      "20% reduced Effect of Chill on you",
+      "20% increased Chill Duration on Enemies",
+      "30% increased Magnitude of Chill you inflict",
+      "Enemies permanently take 2% increased Damage for each second they've ever been Chilled by you, up to a maximum of 10%"
+    ],
+    "trade_id": "explicit.stat_3850797892|5"
+  },
+  "moderate bastion affinity": {
+    "tier": "moderate",
+    "name": "Bastion Affinity",
+    "tag": "attack",
+    "bonuses": [
+      "15% increased Block chance",
+      "Your Heavy Stun buildup empties 25% faster",
+      "4% increased Attack Speed",
+      "+1% to maximum Block chance",
+      "30% increased Attack Damage if you've Blocked a Hit with a Blocking Skill Recently"
+    ],
+    "trade_id": "explicit.stat_3850797892|42"
+  },
+  "moderate berserk affinity": {
+    "tier": "moderate",
+    "name": "Berserk Affinity",
+    "tag": "attack",
+    "bonuses": [
+      "Gain 5 Rage when Hit by an Enemy",
+      "Gain 2 Rage on Hit",
+      "6% chance that if you would gain Rage on Hit, you instead gain up to your maximum Rage",
+      "+3 to Maximum Rage",
+      "6% increased Skill Speed while at maximum Rage"
+    ],
+    "trade_id": "explicit.stat_3850797892|43"
+  },
+  "moderate bewitchment affinity": {
+    "tier": "moderate",
+    "name": "Bewitchment Affinity",
+    "tag": "curse",
+    "bonuses": [
+      "12% increased Mana Cost Efficiency of Curses",
+      "Curse Skills have 12% increased Cast Speed",
+      "Enemies you Curse have -5% to all Resistances",
+      "12% increased Curse Magnitudes",
+      "You can apply an additional Curse"
+    ],
+    "trade_id": "explicit.stat_3850797892|57"
+  },
+  "moderate boast affinity": {
+    "tier": "moderate",
+    "name": "Boast Affinity",
+    "tag": "attack",
+    "bonuses": [
+      "Empowered Attacks deal 20% increased Damage",
+      "12% increased total Power counted by Warcries",
+      "Warcries Empower an additional Attack",
+      "Warcry Skills have 20% increased Area of Effect",
+      "Empowered Attacks Gain 8% of Damage as Extra Physical Damage"
+    ],
+    "trade_id": "explicit.stat_3850797892|45"
+  },
+  "moderate bond affinity": {
+    "tier": "moderate",
+    "name": "Bond Affinity",
+    "tag": "minion",
+    "bonuses": [
+      "Companions have 5% increased Movement Speed",
+      "Companions have +22% to all Elemental Resistances",
+      "Companions have 30% increased maximum Life",
+      "18% increased Reservation Efficiency of Companion Skills",
+      "Recover 15% of your maximum Life over 4 seconds when a Companion Revives"
+    ],
+    "trade_id": "explicit.stat_3850797892|19"
+  },
+  "moderate charged affinity": {
+    "tier": "moderate",
+    "name": "Charged Affinity",
+    "tag": "lightning",
+    "bonuses": [
+      "+1% to Maximum Lightning Resistance",
+      "20% reduced effect of Shock on you",
+      "20% increased Elemental Infusion duration",
+      "12% increased Lightning Damage",
+      "+1 to maximum Lightning Infusions"
+    ],
+    "trade_id": "explicit.stat_3850797892|9"
+  },
+  "moderate conduction affinity": {
+    "tier": "moderate",
+    "name": "Conduction Affinity",
+    "tag": "resistance",
+    "bonuses": [
+      "+15% to Lightning Resistance",
+      "+1% to Maximum Lightning Resistance",
+      "30% reduced effect of Shock on you",
+      "16% increased Elemental Ailment Threshold",
+      "5% of Fire and Cold Damage taken as Lightning"
+    ],
+    "trade_id": "explicit.stat_3850797892|53"
+  },
+  "moderate crushing affinity": {
+    "tier": "moderate",
+    "name": "Crushing Affinity",
+    "tag": "physical",
+    "bonuses": [
+      "Break 30% increased Armour",
+      "12% increased Global Physical Damage",
+      "30% increased Stun Buildup",
+      "20% increased effect of Fully Broken Armour",
+      "Break 33% of Armour on Heavy Stunning an Enemy"
+    ],
+    "trade_id": "explicit.stat_3850797892|14"
+  },
+  "moderate dispersion affinity": {
+    "tier": "moderate",
+    "name": "Dispersion Affinity",
+    "tag": "resistance",
+    "bonuses": [
+      "+15% to Fire Resistance",
+      "+1% to Maximum Fire Resistance",
+      "30% reduced Magnitude of Ignite on you",
+      "16% increased Elemental Ailment Threshold",
+      "5% of Cold and Lightning Damage taken as Fire"
+    ],
+    "trade_id": "explicit.stat_3850797892|51"
+  },
+  "moderate elusion affinity": {
+    "tier": "moderate",
+    "name": "Elusion Affinity",
+    "tag": "evasion",
+    "bonuses": [
+      "Gain Deflection Rating equal to 16% of Evasion Rating",
+      "16% increased Evasion Rating",
+      "Prevent +1% of Damage from Deflected Hits",
+      "30% increased Evasion Rating from Equipped Body Armour",
+      "Recover 2% of the total Evasion Rating on your Equipped Items as Life over 4 seconds when you Deflect a Hit"
+    ],
+    "trade_id": "explicit.stat_3850797892|29"
+  },
+  "moderate enhancement affinity": {
+    "tier": "moderate",
+    "name": "Enhancement Affinity",
+    "tag": "attack",
+    "bonuses": [
+      "14% increased Attack Damage",
+      "+0.1 metres to Melee Strike Range",
+      "4% increased Attack Speed",
+      "+0.2 metres to Melee Strike Range",
+      "Strikes deal Splash Damage"
+    ],
+    "trade_id": "explicit.stat_3850797892|41"
+  },
+  "moderate entropy affinity": {
+    "tier": "moderate",
+    "name": "Entropy Affinity",
+    "tag": "chaos",
+    "bonuses": [
+      "+1% to Maximum Chaos Resistance",
+      "+13% to Chaos Resistance",
+      "23% increased Decay inflicted",
+      "11% increased Withered Magnitude",
+      "Withered you inflict has infinite Duration"
+    ],
+    "trade_id": "explicit.stat_3850797892|10"
+  },
+  "moderate flow affinity": {
+    "tier": "moderate",
+    "name": "Flow Affinity",
+    "tag": "attack",
+    "bonuses": [
+      "Skills lose Combo 20% slower",
+      "20% chance to build an additional Combo on Hit",
+      "4% increased Attack Speed",
+      "Skills deal 4% increased Damage per Combo consumed",
+      "Recover 1% of maximum Life over 4 seconds per Combo expended for skill use"
+    ],
+    "trade_id": "explicit.stat_3850797892|44"
+  },
+  "moderate fulmination affinity": {
+    "tier": "moderate",
+    "name": "Fulmination Affinity",
+    "tag": "lightning",
+    "bonuses": [
+      "+1% to Maximum Lightning Resistance",
+      "20% reduced effect of Shock on you",
+      "5% increased Attack and Cast Speed with Lightning Skills",
+      "12% increased Lightning Damage",
+      "+5 to Evasion Rating per 50 Lightning Damage taken from Hits Recently"
+    ],
+    "trade_id": "explicit.stat_3850797892|7"
+  },
+  "moderate gelid affinity": {
+    "tier": "moderate",
+    "name": "Gelid Affinity",
+    "tag": "cold",
+    "bonuses": [
+      "+1% to Maximum Cold Resistance",
+      "20% reduced Freeze Duration on you",
+      "20% increased Elemental Infusion duration",
+      "12% increased Cold Damage",
+      "+1 to maximum Cold Infusions"
+    ],
+    "trade_id": "explicit.stat_3850797892|6"
+  },
+  "moderate glacial affinity": {
+    "tier": "moderate",
+    "name": "Glacial Affinity",
+    "tag": "cold",
+    "bonuses": [
+      "+1% to Maximum Cold Resistance",
+      "20% reduced Freeze Duration on you",
+      "20% increased Freeze Buildup",
+      "12% increased Freeze Duration on Enemies",
+      "Recover 1% of maximum Mana per second if you've Frozen a target in the past 8 seconds"
+    ],
+    "trade_id": "explicit.stat_3850797892|4"
+  },
+  "moderate horde affinity": {
+    "tier": "moderate",
+    "name": "Horde Affinity",
+    "tag": "minion",
+    "bonuses": [
+      "20% increased Minion Duration",
+      "Minions have 12% increased Movement Speed",
+      "Temporary Minion Skills have +1 to Limit of Minions summoned",
+      "Minions deal 20% increased Damage",
+      "Temporary Minion Skills have +2 to Limit of Minions summoned"
+    ],
+    "trade_id": "explicit.stat_3850797892|18"
+  },
+  "moderate hunger affinity": {
+    "tier": "moderate",
+    "name": "Hunger Affinity",
+    "tag": "life",
+    "bonuses": [
+      "33% increased amount of Life Leeched",
+      "4% increased maximum Life",
+      "Recover 2% of maximum Life on Kill",
+      "30% increased Damage while Leeching Life",
+      "Leech Life 12% faster"
+    ],
+    "trade_id": "explicit.stat_3850797892|23"
+  },
+  "moderate idolatry affinity": {
+    "tier": "moderate",
+    "name": "Idolatry Affinity",
+    "tag": "caster",
+    "bonuses": [
+      "12% increased Cost Efficiency of Spells",
+      "Spells Cast by Totems have 6% increased Cast Speed",
+      "6% increased Cast Speed while you have a Totem",
+      "12% increased Spell Damage while you have a Totem",
+      "+1 to maximum number of Summoned Totems which cast Spells"
+    ],
+    "trade_id": "explicit.stat_3850797892|49"
+  },
+  "moderate infernal affinity": {
+    "tier": "moderate",
+    "name": "Infernal Affinity",
+    "tag": "fire",
+    "bonuses": [
+      "+1% to Maximum Fire Resistance",
+      "20% reduced Magnitude of Ignite on you",
+      "20% increased Elemental Infusion duration",
+      "12% increased Fire Damage",
+      "+1 to maximum Fire Infusions"
+    ],
+    "trade_id": "explicit.stat_3850797892|3"
+  },
+  "moderate influence affinity": {
+    "tier": "moderate",
+    "name": "Influence Affinity",
+    "tag": "aura",
+    "bonuses": [
+      "6% increased Reservation Efficiency of Aura Skills",
+      "Aura Skills have 12% increased Magnitudes",
+      "Allies in your Presence have +11% to Chaos Resistance",
+      "16% increased Presence Area of Effect",
+      "Allies in your Presence have +12% to all Elemental Resistances"
+    ],
+    "trade_id": "explicit.stat_3850797892|38"
+  },
+  "moderate initiative affinity": {
+    "tier": "moderate",
+    "name": "Initiative Affinity",
+    "tag": "critical",
+    "bonuses": [
+      "Opening Blows have 15% increased Critical Damage Bonus",
+      "Hits against you have 20% reduced Critical Damage Bonus",
+      "Opening Blows have 12% increased Critical Hit Chance",
+      "15% increased Critical Damage Bonus",
+      "Opening Blows have +2% to Critical Hit Chance"
+    ],
+    "trade_id": "explicit.stat_3850797892|31"
+  },
+  "moderate insulation affinity": {
+    "tier": "moderate",
+    "name": "Insulation Affinity",
+    "tag": "resistance",
+    "bonuses": [
+      "+15% to Cold Resistance",
+      "+1% to Maximum Cold Resistance",
+      "30% reduced Effect of Chill on you",
+      "16% increased Elemental Ailment Threshold",
+      "5% of Fire and Lightning Damage taken as Cold"
+    ],
+    "trade_id": "explicit.stat_3850797892|52"
+  },
+  "moderate lancing affinity": {
+    "tier": "moderate",
+    "name": "Lancing Affinity",
+    "tag": "physical",
+    "bonuses": [
+      "Maim targets you Extract Impale from for 4 seconds",
+      "12% increased Global Physical Damage",
+      "12% increased Impale Magnitude",
+      "You can apply +3 Maximum Impales on targets",
+      "50% Surpassing chance to extract an additional Impale"
+    ],
+    "trade_id": "explicit.stat_3850797892|12"
+  },
+  "moderate leadership affinity": {
+    "tier": "moderate",
+    "name": "Leadership Affinity",
+    "tag": "minion",
+    "bonuses": [
+      "Minions have 12% increased maximum Life",
+      "Minions have 15% additional Physical Damage Reduction",
+      "Minions Regenerate 1% of maximum Life per second",
+      "Minions have +11% to Chaos Resistance",
+      "12% increased Reservation Efficiency of Minion Skills"
+    ],
+    "trade_id": "explicit.stat_3850797892|17"
+  },
+  "moderate liturgy affinity": {
+    "tier": "moderate",
+    "name": "Liturgy Affinity",
+    "tag": "curse",
+    "bonuses": [
+      "12% increased Mana Cost Efficiency of Curses",
+      "12% increased Area of Effect of Curses",
+      "Curse Skills have +1 to Limit",
+      "12% increased Curse Magnitudes",
+      "You have Arcane Surge while on Cursed Ground"
+    ],
+    "trade_id": "explicit.stat_3850797892|59"
+  },
+  "moderate marksman affinity": {
+    "tier": "moderate",
+    "name": "Marksman Affinity",
+    "tag": "critical",
+    "bonuses": [
+      "15% increased Effect of your Mark Skills",
+      "Hits against you have 20% reduced Critical Damage Bonus",
+      "15% increased Critical Damage Bonus",
+      "+1% to Critical Hit Chance against Marked enemies",
+      "Your Marked targets take 7% increased Damage from Critical Hits"
+    ],
+    "trade_id": "explicit.stat_3850797892|32"
+  },
+  "moderate molten affinity": {
+    "tier": "moderate",
+    "name": "Molten Affinity",
+    "tag": "fire",
+    "bonuses": [
+      "+1% to Maximum Fire Resistance",
+      "20% reduced Magnitude of Ignite on you",
+      "5% increased Attack and Cast Speed with Fire Skills",
+      "12% increased Fire Damage",
+      "1% of Fire Damage prevented Recouped as Life"
+    ],
+    "trade_id": "explicit.stat_3850797892|1"
+  },
+  "moderate monument affinity": {
+    "tier": "moderate",
+    "name": "Monument Affinity",
+    "tag": "attack",
+    "bonuses": [
+      "12% increased Cost Efficiency of Attacks",
+      "Attacks used by Totems have 6% increased Attack Speed",
+      "",
+      "12% increased Attack Damage while you have a Totem",
+      "+1 to maximum number of Summoned Totems which use Attacks"
+    ],
+    "trade_id": "explicit.stat_3850797892|46"
+  },
+  "moderate morale affinity": {
+    "tier": "moderate",
+    "name": "Morale Affinity",
+    "tag": "aura",
+    "bonuses": [
+      "6% increased Reservation Efficiency of Aura Skills",
+      "Aura Skills have 12% increased Magnitudes",
+      "50% increased Mana Regeneration Rate while an Ally is in your Presence",
+      "16% increased Presence Area of Effect",
+      "Allies in your Presence have 50% increased Mana Regeneration Rate"
+    ],
+    "trade_id": "explicit.stat_3850797892|40"
+  },
+  "moderate order affinity": {
+    "tier": "moderate",
+    "name": "Order Affinity",
+    "tag": "resistance",
+    "bonuses": [
+      "+13% to Chaos Resistance",
+      "+1% to Maximum Chaos Resistance",
+      "30% reduced effect of Withered on you",
+      "16% increased Elemental Ailment Threshold",
+      "5% of Chaos Damage from Hits taken as Damage of a random Element"
+    ],
+    "trade_id": "explicit.stat_3850797892|54"
+  },
+  "moderate osteomancy affinity": {
+    "tier": "moderate",
+    "name": "Osteomancy Affinity",
+    "tag": "physical",
+    "bonuses": [
+      "10% increased Defiler Magnitude",
+      "12% increased Global Physical Damage",
+      "12% increased Damage with Bone Skills",
+      "+2 to maximum Defiler",
+      "10% chance to gain 1 Defiler when you Hit a Rare or Unique target with a Bone Skill"
+    ],
+    "trade_id": "explicit.stat_3850797892|15"
+  },
+  "moderate principle affinity": {
+    "tier": "moderate",
+    "name": "Principle Affinity",
+    "tag": "caster",
+    "bonuses": [
+      "Meta Skills gain 12% increased Energy",
+      "Invocation Spells have 12% increased Critical Damage Bonus",
+      "Invocated Spells have 20% chance to consume half as much Energy",
+      "Invocated Spells deal 12% increased Damage",
+      "Invocated skills have 20% increased Maximum Energy"
+    ],
+    "trade_id": "explicit.stat_3850797892|50"
+  },
+  "moderate reaper affinity": {
+    "tier": "moderate",
+    "name": "Reaper Affinity",
+    "tag": "critical",
+    "bonuses": [
+      "15% increased Critical Damage Bonus if you have Culled an Enemy Recently",
+      "Hits against you have 20% reduced Critical Damage Bonus",
+      "15% increased Critical Hit Chance if you have Culled an Enemy Recently",
+      "12% increased Culling Strike Threshold",
+      "1% increased Critical Damage Bonus per 5% increased Culling Strike Threshold"
+    ],
+    "trade_id": "explicit.stat_3850797892|33"
+  },
+  "moderate resilience affinity": {
+    "tier": "moderate",
+    "name": "Resilience Affinity",
+    "tag": "armour",
+    "bonuses": [
+      "+12% of Armour also applies to Elemental Damage",
+      "16% increased Armour",
+      "30% increased Stun Threshold",
+      "30% increased Armour from Equipped Body Armour",
+      "Defend with 150% of Armour while on Low Life"
+    ],
+    "trade_id": "explicit.stat_3850797892|28"
+  },
+  "moderate root affinity": {
+    "tier": "moderate",
+    "name": "Root Affinity",
+    "tag": "physical",
+    "bonuses": [
+      "12% increased Skill Effect Duration for Plant Skills",
+      "12% increased Global Physical Damage",
+      "12% increased Damage with Plant Skills",
+      "Plants have a 12% chance to immediately Overgrow",
+      "Physical Damage with Plant Skills is Pinning"
+    ],
+    "trade_id": "explicit.stat_3850797892|16"
+  },
+  "moderate ruination affinity": {
+    "tier": "moderate",
+    "name": "Ruination Affinity",
+    "tag": "curse",
+    "bonuses": [
+      "15% faster Curse Activation",
+      "Curse Skills have 12% increased Cast Speed",
+      "20% less Curse Duration",
+      "12% increased Curse Magnitudes",
+      "Recover 1% of your maximum Mana per second if you inflicted a Curse Recently"
+    ],
+    "trade_id": "explicit.stat_3850797892|58"
+  },
+  "moderate sanguimancy affinity": {
+    "tier": "moderate",
+    "name": "Sanguimancy Affinity",
+    "tag": "life",
+    "bonuses": [
+      "25% of Spell Mana Cost Converted to Life Cost",
+      "4% increased maximum Life",
+      "10% of Damage taken Recouped as Life",
+      "25% increased Life Regeneration rate",
+      "20% increased Life Cost Efficiency"
+    ],
+    "trade_id": "explicit.stat_3850797892|24"
+  },
+  "moderate satiety affinity": {
+    "tier": "moderate",
+    "name": "Satiety Affinity",
+    "tag": "mana",
+    "bonuses": [
+      "33% increased amount of Mana Leeched",
+      "4% increased maximum Mana",
+      "Recover 2% of maximum Mana on Kill",
+      "30% increased Damage while Leeching Mana",
+      "Leech Mana 12% faster"
+    ],
+    "trade_id": "explicit.stat_3850797892|27"
+  },
+  "moderate scorching affinity": {
+    "tier": "moderate",
+    "name": "Scorching Affinity",
+    "tag": "fire",
+    "bonuses": [
+      "+1% to Maximum Fire Resistance",
+      "20% reduced Magnitude of Ignite on you",
+      "Ignites you inflict deal Damage 12% faster",
+      "12% increased Ignite Duration on Enemies",
+      "Enemies Ignited by you have -5% to Fire Resistance"
+    ],
+    "trade_id": "explicit.stat_3850797892|2"
+  },
+  "moderate siege affinity": {
+    "tier": "moderate",
+    "name": "Siege Affinity",
+    "tag": "caster",
+    "bonuses": [
+      "Spell Skills have 12% increased Area of Effect",
+      "4% increased Cast Speed",
+      "Area Skills have 20% chance to Knock Enemies Back on Hit",
+      "12% increased Spell Area Damage",
+      "Spells have 30% increased Area of Effect if you haven't Cast a Spell Recently"
+    ],
+    "trade_id": "explicit.stat_3850797892|47"
+  },
+  "moderate skulking affinity": {
+    "tier": "moderate",
+    "name": "Skulking Affinity",
+    "tag": "critical",
+    "bonuses": [
+      "15% increased Critical Damage Bonus with Ambushing Skills",
+      "Hits against you have 20% reduced Critical Damage Bonus",
+      "15% increased Critical Hit chance with Ambushing Skills",
+      "12% increased Critical Damage Bonus",
+      "+2% to Critical Hit chance with Ambushing Skills"
+    ],
+    "trade_id": "explicit.stat_3850797892|34"
+  },
+  "moderate slinger affinity": {
+    "tier": "moderate",
+    "name": "Slinger Affinity",
+    "tag": "caster",
+    "bonuses": [
+      "15% increased Projectile Speed for Spell Skills",
+      "4% increased Cast Speed",
+      "15% chance for Spell Skills to fire 2 additional Projectiles",
+      "12% increased Spell Damage",
+      "Projectiles from Spells Chain +1 times"
+    ],
+    "trade_id": "explicit.stat_3850797892|48"
+  },
+  "moderate static affinity": {
+    "tier": "moderate",
+    "name": "Static Affinity",
+    "tag": "lightning",
+    "bonuses": [
+      "+1% to Maximum Lightning Resistance",
+      "20% reduced effect of Shock on you",
+      "20% increased chance to Shock",
+      "20% increased Magnitude of Shock you inflict",
+      "Enemies you Shock are Blinded for 4 seconds"
+    ],
+    "trade_id": "explicit.stat_3850797892|8"
+  },
+  "moderate subdual affinity": {
+    "tier": "moderate",
+    "name": "Subdual Affinity",
+    "tag": "physical",
+    "bonuses": [
+      "Enemies are Maimed for 4 seconds after becoming Unpinned",
+      "12% increased Global Physical Damage",
+      "33% increased Pin Buildup",
+      "12% increased Pin Duration",
+      "Damage with Critical Hits against Pinned targets is Lucky"
+    ],
+    "trade_id": "explicit.stat_3850797892|13"
+  },
+  "moderate thirst affinity": {
+    "tier": "moderate",
+    "name": "Thirst Affinity",
+    "tag": "life",
+    "bonuses": [
+      "20% increased Life Recovery from Flasks",
+      "4% increased maximum Life",
+      "33% increased Life Flask Charges gained",
+      "25% increased Life Regeneration rate",
+      "Life Flasks gain 1 charges per Second"
+    ],
+    "trade_id": "explicit.stat_3850797892|22"
+  },
+  "moderate tumble affinity": {
+    "tier": "moderate",
+    "name": "Tumble Affinity",
+    "tag": "speed",
+    "bonuses": [
+      "3% increased Movement Speed",
+      "12% faster Dodge Roll if you haven't Dodge Rolled Recently",
+      "Remove a random Ailment when you Dodge Roll if you haven't Dodge Rolled Recently",
+      "+1 metre to Dodge Roll distance if you haven't Dodge Rolled Recently",
+      "Your speed is unaffected by Slows while Dodge Rolling"
+    ],
+    "trade_id": "explicit.stat_3850797892|36"
+  },
+  "moderate vigour affinity": {
+    "tier": "moderate",
+    "name": "Vigour Affinity",
+    "tag": "aura",
+    "bonuses": [
+      "6% increased Reservation Efficiency of Aura Skills",
+      "Aura Skills have 12% increased Magnitudes",
+      "Regenerate 1% of maximum Life per second while an Ally is in your Presence",
+      "16% increased Presence Area of Effect",
+      "Allies in your Presence Regenerate 1% of their Maximum Life per second"
+    ],
+    "trade_id": "explicit.stat_3850797892|39"
+  },
+  "moderate virulence affinity": {
+    "tier": "moderate",
+    "name": "Virulence Affinity",
+    "tag": "ailment",
+    "bonuses": [
+      "20% chance to Poison on Hit",
+      "12% increased Poison Duration",
+      "8% increased Magnitude of Poison you inflict",
+      "12% reduced duration of Ailments on you",
+      "Targets can be affected by +1 of your Poisons at the same time"
+    ],
+    "trade_id": "explicit.stat_3850797892|55"
+  },
+  "moderate viscera affinity": {
+    "tier": "moderate",
+    "name": "Viscera Affinity",
+    "tag": "physical",
+    "bonuses": [
+      "25% chance for Attacks to Maim on Hit against Bleeding Enemies",
+      "12% increased Global Physical Damage",
+      "12% increased Magnitude of Bleeding you inflict",
+      "Bleeding you inflict deals damage 12% faster",
+      "Bleeding you inflict on Low Life targets is Aggravated"
+    ],
+    "trade_id": "explicit.stat_3850797892|11"
+  },
+  "moderate vitae affinity": {
+    "tier": "moderate",
+    "name": "Vitae Affinity",
+    "tag": "life",
+    "bonuses": [
+      "Regenerate 0.5% of maximum Life per second",
+      "4% increased maximum Life",
+      "10% of Damage taken Recouped as Life",
+      "25% increased Life Regeneration rate",
+      "You count as on Full Life while you are on Low Life"
+    ],
+    "trade_id": "explicit.stat_3850797892|21"
+  },
+  "moderate welling affinity": {
+    "tier": "moderate",
+    "name": "Welling Affinity",
+    "tag": "mana",
+    "bonuses": [
+      "20% increased Mana Recovery from Flasks",
+      "4% increased maximum Mana",
+      "33% increased Mana Flask Charges gained",
+      "30% increased Mana Regeneration Rate",
+      "Mana Flasks gain 1 charges per Second"
+    ],
+    "trade_id": "explicit.stat_3850797892|26"
+  }
+}
